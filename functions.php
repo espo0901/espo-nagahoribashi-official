@@ -95,8 +95,6 @@ function description_in_nav_menu($item_output, $item, $depth, $args) {
 }
 
 
-//自動更新を無効にする 2025 2 11
-add_filter( 'automatic_updater_disabled', '__return_true' );
 
 // 投稿ページのサムネイル画像 有効化
 add_theme_support('post-thumbnails');//両方
