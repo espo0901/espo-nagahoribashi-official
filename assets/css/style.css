@@ -20,7 +20,7 @@
   background-image: var(--hero-bg);
   background-size: cover;
   background-position: center;
-  /*background-color: #fff;*//*2025 1/3更新*/
+  /*background-color: #fff;*//*2025 1/3更新*/
   /* フルブリード（Lightning等のコンテナを突破） */
   position: relative;
   width: 100vw;
@@ -35,7 +35,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  /*background: rgba(255, 200, 150, 0.3);*/ /* ←色味＋透明度を調整 2027 1/3更新 */
+  /*background: rgba(255, 200, 150, 0.3);*/ /* ←色味＋透明度を調整 2027 1/3更新 */
   mix-blend-mode: multiply;              /* ←乗算で色調補正 */
   z-index: 0;
 	pointer-events:none;
