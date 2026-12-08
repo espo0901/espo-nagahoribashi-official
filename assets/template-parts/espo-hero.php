@@ -47,7 +47,7 @@ $inner   = $a['content'] ? wp_kses_post($a['content']) : '';
         <!-- バルーン -->
         <div class="espo-balloon right">
             <div class="icon">
-                <img src="https://e-spo.org/espo_site02/wp-content/uploads/2024/12/シエン立ち絵-2-1.png" alt="シエン">
+                <img src="https://e-spo.org/wp-content/uploads/2024/12/シエン立ち絵-2-1.png" alt="シエン">
             </div>
             <div class="content">
                 <p class="espo-ruby"><strong>とりあえず[見学]{けんがく}だけでもOK</strong></p>

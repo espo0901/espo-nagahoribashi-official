@@ -67,7 +67,7 @@ function add_og_image_meta_tag() {
     if (has_post_thumbnail()) {
         echo '<meta property="og:image" content="' . get_the_post_thumbnail_url() . '" />' . "\n";
     } else {
-        echo '<meta property="og:image" content="http://e-spo.org/espo_site02/wp-content/uploads/2024/09/cropped-espo長堀橋03.png" />' . "\n";
+        echo '<meta property="og:image" content="http://e-spo.org/wp-content/uploads/2024/09/cropped-espo長堀橋03.png" />' . "\n";
     }
 }
 add_action('wp_head', 'add_og_image_meta_tag');
