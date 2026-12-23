@@ -73,6 +73,65 @@
 }
 
 
+/* HOMEの案内文はイラストの外に置く。既存の色と文字アニメーションは維持。 */
+.lg-home-hero {
+  position: relative;
+}
+
+.lg-home-hero__copy.hero-text {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35em 1em;
+  margin: 0;
+  padding: 0.75rem 0;
+  transform: none;
+  text-align: center;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+}
+
+.lg-home-hero__copy strong {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+}
+
+@media screen and (width > 768px) {
+  /* 吹き出しはPCで従来の位置を基準にし、短い画面でも絵の下にはみ出さない。 */
+  .lg-home-hero > .lg-hero__content {
+    position: absolute;
+    top: min(calc(27.75rem + 10vw), calc(80vh - 143px + 1rem));
+    bottom: auto;
+    left: 50%;
+    width: 100vw;
+    padding: 0 10vw;
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .lg-home-hero > .lg-hero {
+    height: auto;
+  }
+
+  /* 固定高の空きは残さず、図版・案内文・既存の吹き出しを順に並べる。 */
+  .lg-home-hero > .lg-hero__content {
+    position: relative;
+    inset: auto;
+    width: fit-content;
+    max-width: 100%;
+    pointer-events: none;
+  }
+
+  .lg-home-hero .espo-balloon {
+    bottom: auto;
+  }
+}
+
+
 /*背景画像スライド*/
 .wp-block-cover__image-background {
   transition: opacity 1s ease-in-out; /* JavaScriptでフェード効果を適用 */
