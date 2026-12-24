@@ -78,27 +78,31 @@
   position: relative;
 }
 
+/* 案内文は親幅に合わせて最大2rem。スマホでは「一般就労へ」の後で改行する。 */
 .lg-home-hero__copy.hero-text {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.35em 1em;
+  container-type: inline-size;
+  gap: .35em 0;
   margin: 0;
   padding: 0.75rem 0;
   transform: none;
   text-align: center;
-  font-size: clamp(1.1rem, 2vw, 1.5rem);
 }
 
 .lg-home-hero__copy strong {
   max-width: 100%;
   margin: 0;
-  padding: 0;
-  font-size: inherit;
+  padding: 0.75rem;
+  font-size: clamp(1rem, 4cqi - 0.125rem, 2rem);
 }
 
 @media screen and (width > 768px) {
+  .lg-home-hero__copy strong:first-child { border-start-end-radius: 0; border-end-end-radius: 0; }
+  .lg-home-hero__copy strong:last-child { border-start-start-radius: 0; border-end-start-radius: 0; }
+
   /* 吹き出しはPCで従来の位置を基準にし、短い画面でも絵の下にはみ出さない。 */
   .lg-home-hero > .lg-hero__content {
     position: absolute;
@@ -113,6 +117,15 @@
 }
 
 @media screen and (max-width: 768px) {
+  .lg-home-hero__copy.hero-text {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lg-home-hero__copy strong {
+    font-size: clamp(1rem, min(6.8cqi, 7.1cqi - 0.125rem), 2rem);
+  }
+
   .lg-home-hero > .lg-hero {
     height: auto;
   }
