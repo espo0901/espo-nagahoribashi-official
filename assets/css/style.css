@@ -95,8 +95,8 @@
 .lg-home-hero__copy strong {
   max-width: 100%;
   margin: 0;
-  padding: 0;
-  font-size: clamp(1rem, 4cqi, 2rem);
+  padding: 0.75rem;
+  font-size: clamp(1rem, 4cqi - 0.125rem, 2rem);
 }
 
 @media screen and (width > 768px) {
@@ -123,7 +123,7 @@
   }
 
   .lg-home-hero__copy strong {
-    font-size: clamp(1rem, 6.8cqi, 2rem);
+    font-size: clamp(1rem, min(6.8cqi, 7.1cqi - 0.125rem), 2rem);
   }
 
   .lg-home-hero > .lg-hero {
