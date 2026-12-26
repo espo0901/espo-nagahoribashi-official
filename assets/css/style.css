@@ -246,7 +246,7 @@
   transform: translateX(-50%);
   width: 180px;
   height: 180px;
-  background-image: url('https://e-spo.org/wp-content/uploads/2024/08/ひまわり.png');
+  background-image: url('../images/sunflower-540.webp');
   background-size: contain;
   background-repeat: no-repeat;
   z-index: 0;
@@ -310,7 +310,7 @@ position: relative;
 /* 左右の装飾画像を一か所で指定する。 */
 .himawari_dec::before,
 .himawari_dec::after {
-  background-image: url('https://e-spo.org/wp-content/uploads/2024/08/飾りひまわり.png');
+  background-image: url('../images/intro-sunflowers-540.webp');
 }
 
 .himawari_dec::before {
