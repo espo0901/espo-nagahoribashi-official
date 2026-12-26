@@ -63,7 +63,7 @@ $copy_below = is_front_page();
         <!-- バルーン -->
         <div class="espo-balloon right">
             <div class="icon">
-                <img src="https://e-spo.org/wp-content/uploads/2024/12/シエン立ち絵-2-1.png" width="140" height="140" alt="シエン">
+                <img src="<?php echo esc_url( get_stylesheet_directory_uri() . '/assets/images/shien-420.webp' ); ?>" width="140" height="140" alt="シエン">
             </div>
             <div class="content">
                 <p class="espo-ruby"><strong>とりあえず[見学]{けんがく}だけでもOK</strong></p>

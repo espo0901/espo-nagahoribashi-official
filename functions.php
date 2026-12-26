@@ -184,7 +184,7 @@ add_shortcode('LG_footer-widget', 'footer_widget_shortcode');
 
 // 先読みと背景表示で同じ画像URLを使う。
 function espo_lg_hero_image_url() {
-    return get_stylesheet_directory_uri() . '/assets/images/espo-hero-image.png';
+    return get_stylesheet_directory_uri() . '/assets/images/espo-hero-image-1280.webp';
 }
 
 // ヒーローを含む固定HOMEだけで、CSSの適用前にメイン画像の取得を促す。
