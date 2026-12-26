@@ -307,6 +307,12 @@
 position: relative;
 }
 
+/* 左右の装飾画像を一か所で指定する。 */
+.himawari_dec::before,
+.himawari_dec::after {
+  background-image: url('https://e-spo.org/wp-content/uploads/2024/08/飾りひまわり.png');
+}
+
 .himawari_dec::before {
   content: '';
   position: absolute;
@@ -314,8 +320,6 @@ position: relative;
   left: -80px;
   width: 180px;
   height: 180px;
-  /*background-image: url('https://e-spo.org/espo_site02/wp-content/uploads/2024/08/ひまわ_タイトル横.png');*/
-  background-image: url('https://e-spo.org/wp-content/uploads/2024/08/飾りひまわり.png');
   background-size: contain;
   background-repeat: no-repeat;
   transform: scaleX(-1);
@@ -328,8 +332,6 @@ position: relative;
   right: -80px;
   width: 180px;
   height: 180px;
-  /*background-image: url('https://e-spo.org/espo_site02/wp-content/uploads/2024/08/ひまわ_タイトル横_反転.png');*/
-  background-image: url('https://e-spo.org/wp-content/uploads/2024/08/飾りひまわり.png');
   background-size: contain;
   background-repeat: no-repeat;
 
@@ -553,8 +555,6 @@ position: relative;
   left: -80px;
   width: 180px;
   height: 180px;
-  /*background-image: url('https://e-spo.org/espo_site02/wp-content/uploads/2024/08/ひまわ_タイトル横.png');*/
-  background-image: url('https://e-spo.org/wp-content/uploads/2024/08/飾りひまわり.png');
   background-size: contain;
   background-repeat: no-repeat;
   transform: scaleX(-1);
@@ -567,8 +567,6 @@ position: relative;
   right: -80px;
   width: 180px;
   height: 180px;
-  /*background-image: url('https://e-spo.org/espo_site02/wp-content/uploads/2024/08/ひまわ_タイトル横_反転.png');*/
-  background-image: url('https://e-spo.org/wp-content/uploads/2024/08/飾りひまわり.png');
   background-size: contain;
   background-repeat: no-repeat;
 

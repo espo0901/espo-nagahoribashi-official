@@ -11,9 +11,8 @@
  * - content  : 中央テキストHTML（任意）
  * - class    : 追加クラス（任意）
  */
-$imgPath = get_stylesheet_directory_uri() . '/assets/images/';
 $a = wp_parse_args( $args ?? [], [
-    'img'     => $imgPath . 'espo-hero-image.png',
+    'img'     => espo_lg_hero_image_url(),
     'alt'     => 'ヒーローセクション背景画像',
     'animate' => 'fade',
     'content' => '',
@@ -64,7 +63,7 @@ $copy_below = is_front_page();
         <!-- バルーン -->
         <div class="espo-balloon right">
             <div class="icon">
-                <img src="https://e-spo.org/wp-content/uploads/2024/12/シエン立ち絵-2-1.png" alt="シエン">
+                <img src="https://e-spo.org/wp-content/uploads/2024/12/シエン立ち絵-2-1.png" width="140" height="140" alt="シエン">
             </div>
             <div class="content">
                 <p class="espo-ruby"><strong>とりあえず[見学]{けんがく}だけでもOK</strong></p>
